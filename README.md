@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="jbpa19_github_banner.png"
+       alt="Jose Bernardo Pena - Local AI Agent Engineer"
+       width="100%" />
+</p>
+
 # Jose Bernardo Pena
 
 ### Local AI Agent Engineer | Secure AI Systems | Private LLM Infrastructure
