@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="jbpa19_github_banner.png" alt="Jose Bernardo Pena - Local AI Agent Engineer" width="100%" />
+  <img src="jbpa19_professional_banner.png" alt="José Bernardo Peña Arcila — Network & AI Systems Engineer | Applied Researcher | Local AI Infrastructure" width="100%" />
 </p>
 
 # José Bernardo Peña Arcila
