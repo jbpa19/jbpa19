@@ -32,12 +32,16 @@ I bring experience in network engineering, higher education technology and appli
 
 ### RIDESO — network engineering and technical leadership
 
-National Coordinator (1995–2001); Founding Member and Advisor (2001–2017), including subsequent participation as a founding advisor during the RIU stage.
+National Coordinator of RIDESO (September 1995–December 2001); founding member and technical advisor of RIU (2002–2017), on a non-periodic basis.
 
 The historical archive documents university network architecture, Frame Relay, Cisco routing, VoIP, Internet connectivity and institutional network services. It distinguishes recovered technical evidence from participant testimony and proposed deployments.
 
 ## Academic and research background
 
+- Systems Engineering, Universidad de Los Andes (February 1981–July 1988).
+- M.Sc. in Modeling and Simulation of Systems, Universidad de Los Andes (September 2001–July 2005).
+- Doctor in Education, Universidad Pedagógica Experimental Libertador (September 2007–July 2012).
+- Diploma of Advanced Studies (DEA), University of Granada (September 2009–September 2011).
 - Researcher, TEIS research group, University of Granada, Spain (2008–2014): technical infrastructure, educational platforms and virtual learning environments.
 - Graduate research at Universidad de Los Andes, Venezuela: simulation-based analysis of Voice over IP performance using NS-2 and DiffServ.
 - Experience in higher education teaching, virtual learning and educational technology.
@@ -80,12 +84,16 @@ Integro mi experiencia en ingeniería de redes, tecnología para la educación s
 
 ### RIDESO — ingeniería de redes y liderazgo técnico
 
-Coordinador Nacional (1995–2001); Miembro Fundador y Asesor (2001–2017), incluida la participación posterior como asesor fundador durante la etapa RIU.
+Coordinador nacional de RIDESO (septiembre de 1995–diciembre de 2001); miembro fundador y asesor técnico de RIU (2002–2017), con colaboración no periódica.
 
 El archivo histórico documenta la arquitectura de redes universitarias, Frame Relay, enrutamiento Cisco, VoIP, conectividad a Internet y servicios institucionales. Distingue las evidencias técnicas recuperadas de los testimonios y las propuestas de implementación.
 
 ## Trayectoria académica e investigadora
 
+- Ingeniería de Sistemas, Universidad de Los Andes (febrero de 1981–julio de 1988).
+- Magíster Scientiae en Modelado y Simulación de Sistemas, Universidad de Los Andes (septiembre de 2001–julio de 2005).
+- Doctor en Educación, Universidad Pedagógica Experimental Libertador (septiembre de 2007–julio de 2012).
+- Diploma de Estudios Avanzados (DEA), Universidad de Granada (septiembre de 2009–septiembre de 2011).
 - Investigador del grupo TEIS, Universidad de Granada, España (2008–2014): infraestructura técnica, plataformas educativas y entornos virtuales de aprendizaje.
 - Investigación de posgrado en la Universidad de Los Andes, Venezuela: análisis por simulación del rendimiento de Voz sobre IP mediante NS-2 y DiffServ.
 - Experiencia en docencia universitaria, aprendizaje virtual y tecnología educativa.
