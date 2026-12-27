@@ -1,127 +1,97 @@
 <p align="center">
-  <img src="jbpa19_github_banner.png"
-       alt="Jose Bernardo Pena - Local AI Agent Engineer"
-       width="100%" />
+  <img src="jbpa19_github_banner.png" alt="Jose Bernardo Pena - Local AI Agent Engineer" width="100%" />
 </p>
 
-# Jose Bernardo Pena
+# José Bernardo Peña Arcila
 
-### Local AI Agent Engineer | Secure AI Systems | Private LLM Infrastructure
+**Network & AI Systems Engineer | Applied Researcher | Local AI Infrastructure**
 
-I build local AI agent systems focused on privacy, security, and intelligent automation.
+Orlando, Florida, USA · [LinkedIn](https://www.linkedin.com/in/jbpa19) · [ORCID](https://orcid.org/0000-0001-8448-5700) · [Español](#español)
 
-My current work includes a functional multi-agent prototype built around a central coordinator and multiple specialized agents. The system is currently in the integration and testing phase.
+I bring experience in network engineering, higher education technology and applied research to the development of local-first AI systems. My current work focuses on practical, resource-efficient multi-agent architectures, privacy-conscious automation and verifiable computational results.
 
-## 🚀 Current Project
+## Featured projects
 
-### Local AI Multi-Agent System
+| Project | Focus | Status |
+| --- | --- | --- |
+| [AI-Agents](https://github.com/jbpa19/AI-Agents) | Local multi-agent AI, deterministic EVM analysis, validation and reporting | v0.1.0-alpha |
+| [RIDESO](https://github.com/jbpa19/RIDESO) | Historical university WAN architecture, telecommunications and technical leadership | Historical reconstruction |
 
-A local multi-agent prototype designed to coordinate specialized agents through a central coordinator.
+### AI-Agents — current engineering work
 
-**Current development status:**
-- Functional multi-agent prototype.
-- Central coordinator and multiple specialized agents.
-- Ongoing integration and testing.
-- Development of specialized workflows and agent coordination.
+- Central coordinator and specialized research, analysis and documentation agents.
+- Local inference with Ollama and Qwen3 1.7B.
+- Deterministic Earned Value Management calculations and independent validation.
+- Explicit authorization for web research through the main interface and local report generation.
+- 108 automated tests passed, as documented in the December 21, 2026 project README.
+- CPU-based demonstration on an Intel Core i3-2310M laptop.
 
-**Technology stack:**
-- Python
-- Ollama
-- Qwen3 1.7B
-- LangGraph
-- SQLite
-- Linux
+**Current stack:** Python, Linux, Ollama, Qwen3, LangChain Ollama, Requests, BeautifulSoup, DDGS, unittest, Git.
 
-## 🔐 Technical Focus
+**Roadmap:** LangGraph orchestration, semantic validation, agent identity, credential management, access control, human approval and auditability. Advanced security controls remain under development; the prototype is not a production-grade security boundary.
 
-### Local AI & Agent Engineering
-- Local LLM deployment and execution.
-- Multi-agent architectures and orchestration.
-- Specialized agents and task coordination.
-- Intelligent workflow automation.
+### RIDESO — network engineering and technical leadership
 
-### Secure AI Systems
-- Privacy-first architecture.
-- Identity and credential management.
-- Agent-level permissions and access control.
-- Secure handling of sensitive information.
-- Human approval for sensitive operations.
-- Audit logging and traceability.
+National Coordinator (1995–2001); Founding Member and Advisor (2001–2017), including subsequent participation as a founding advisor during the RIU stage.
 
-Security capabilities are areas of active development and validation, not claims of completed security guarantees.
+The historical archive documents university network architecture, Frame Relay, Cisco routing, VoIP, Internet connectivity and institutional network services. It distinguishes recovered technical evidence from participant testimony and proposed deployments.
 
-## 🛠️ Technologies
+## Academic and research background
 
-`Python` · `Ollama` · `Qwen3` · `LangGraph` · `SQLite` · `Linux` · `Git` · `GitHub`
+- Researcher, TEIS research group, University of Granada, Spain (2008–2014): technical infrastructure, educational platforms and virtual learning environments.
+- Graduate research at Universidad de Los Andes, Venezuela: simulation-based analysis of Voice over IP performance using NS-2 and DiffServ.
+- Experience in higher education teaching, virtual learning and educational technology.
 
-## 🎯 Professional Interests
+## Professional focus
 
-- Local AI Agent Engineering
-- AI Automation Engineering
-- LLM Engineering
-- Private AI Infrastructure
-- Secure AI Systems
+Network architecture · Linux infrastructure · Telecommunications · Local LLM deployment · Multi-agent systems · AI automation · Educational technologies · Applied research
 
-My objective is to build practical, testable AI systems that combine local execution, useful automation, and responsible security practices.
+My goal is to connect established engineering practices with practical, testable AI systems that prioritize reliability, privacy and responsible technology use.
 
 ---
 
 # Español
 
-### Ingeniero de Agentes de IA Locales | Sistemas de IA Seguros | Infraestructura de LLM Privados
+**Ingeniería de redes y sistemas de IA | Investigación aplicada | Infraestructura de IA local**
 
-Desarrollo sistemas de agentes de inteligencia artificial locales, enfocados en privacidad, seguridad y automatización inteligente.
+Orlando, Florida, EE. UU. · [LinkedIn](https://www.linkedin.com/in/jbpa19) · [ORCID](https://orcid.org/0000-0001-8448-5700)
 
-Actualmente trabajo en un prototipo multiagente funcional, construido alrededor de un coordinador central y varios agentes especializados. El sistema se encuentra en fase de integración y pruebas.
+Integro mi experiencia en ingeniería de redes, tecnología para la educación superior e investigación aplicada con el desarrollo de sistemas de inteligencia artificial de ejecución local. Mi trabajo actual se orienta a arquitecturas multiagente eficientes, automatización respetuosa de la privacidad y resultados computacionales verificables.
 
-## 🚀 Proyecto actual
+## Proyectos destacados
 
-### Sistema Multiagente de IA Local
+| Proyecto | Enfoque | Estado |
+| --- | --- | --- |
+| [AI-Agents](https://github.com/jbpa19/AI-Agents) | IA multiagente local, análisis determinista EVM, validación e informes | v0.1.0-alpha |
+| [RIDESO](https://github.com/jbpa19/RIDESO) | Arquitectura histórica WAN universitaria, telecomunicaciones y liderazgo técnico | Reconstrucción histórica |
 
-Prototipo multiagente local diseñado para coordinar agentes especializados mediante un coordinador central.
+### AI-Agents — desarrollo actual
 
-**Estado actual del desarrollo:**
-- Prototipo multiagente funcional.
-- Coordinador central y varios agentes especializados.
-- Integración y pruebas en curso.
-- Desarrollo de flujos especializados y coordinación entre agentes.
+- Coordinador central y agentes especializados en investigación, análisis y documentación.
+- Inferencia local mediante Ollama y Qwen3 1.7B.
+- Cálculos deterministas de valor ganado (EVM) y validación independiente.
+- Autorización explícita para investigación web desde la interfaz principal e informes locales.
+- 108 pruebas automatizadas superadas, según el README del proyecto del 21 de diciembre de 2026.
+- Demostración con CPU en un portátil Intel Core i3-2310M.
 
-**Tecnologías:**
-- Python
-- Ollama
-- Qwen3 1.7B
-- LangGraph
-- SQLite
-- Linux
+**Tecnologías actuales:** Python, Linux, Ollama, Qwen3, LangChain Ollama, Requests, BeautifulSoup, DDGS, unittest y Git.
 
-## 🔐 Enfoque técnico
+**Hoja de ruta:** integración de LangGraph, validación semántica, identidad de agentes, gestión de credenciales, control de acceso, aprobación humana y trazabilidad. Los controles avanzados de seguridad están en desarrollo; el prototipo no constituye una barrera de seguridad de nivel de producción.
 
-### IA local e ingeniería de agentes
-- Implementación y ejecución local de LLM.
-- Arquitecturas multiagente y orquestación.
-- Agentes especializados y coordinación de tareas.
-- Automatización inteligente de flujos de trabajo.
+### RIDESO — ingeniería de redes y liderazgo técnico
 
-### Sistemas de IA seguros
-- Arquitecturas orientadas a la privacidad.
-- Gestión de identidades y credenciales.
-- Permisos por agente y control de acceso.
-- Protección de información sensible.
-- Aprobación humana para operaciones sensibles.
-- Auditoría y trazabilidad.
+Coordinador Nacional (1995–2001); Miembro Fundador y Asesor (2001–2017), incluida la participación posterior como asesor fundador durante la etapa RIU.
 
-Las capacidades de seguridad se encuentran en desarrollo y validación; no se presentan como garantías ya implementadas.
+El archivo histórico documenta la arquitectura de redes universitarias, Frame Relay, enrutamiento Cisco, VoIP, conectividad a Internet y servicios institucionales. Distingue las evidencias técnicas recuperadas de los testimonios y las propuestas de implementación.
 
-## 🛠️ Tecnologías
+## Trayectoria académica e investigadora
 
-`Python` · `Ollama` · `Qwen3` · `LangGraph` · `SQLite` · `Linux` · `Git` · `GitHub`
+- Investigador del grupo TEIS, Universidad de Granada, España (2008–2014): infraestructura técnica, plataformas educativas y entornos virtuales de aprendizaje.
+- Investigación de posgrado en la Universidad de Los Andes, Venezuela: análisis por simulación del rendimiento de Voz sobre IP mediante NS-2 y DiffServ.
+- Experiencia en docencia universitaria, aprendizaje virtual y tecnología educativa.
 
-## 🎯 Intereses profesionales
+## Enfoque profesional
 
-- Ingeniería de agentes de IA locales
-- Automatización con IA
-- Ingeniería de LLM
-- Infraestructura privada de IA
-- Sistemas de IA seguros
+Arquitectura de redes · Infraestructura Linux · Telecomunicaciones · LLM locales · Sistemas multiagente · Automatización con IA · Tecnología educativa · Investigación aplicada
 
-Mi objetivo es construir sistemas de IA prácticos y verificables que combinen ejecución local, automatización útil y prácticas responsables de seguridad.
+Mi objetivo es integrar prácticas consolidadas de ingeniería con sistemas de IA prácticos y verificables, orientados a la confiabilidad, la privacidad y el uso responsable de la tecnología.
